@@ -1,0 +1,28 @@
+<html>
+    <body>
+        <h2 id="title">
+            Hello
+        </h2>
+        <p class="info">
+            Parqagraph text
+        </p>
+        <p class="info">
+            Parqagraph text 2
+        </p>
+        <p>Normal Paragraph</p>
+        <button onclick="demo()">Click me</button>
+        <script>
+            function demo() {
+                //1. get element by id
+                document.getElementById("title").innerHTML = "Welcome to JavaScript";
+                //2. get element by class name
+                let cls= document.getElementsByClassName("info");
+                cls[0].style.colour = "blue";
+                cls[1].style.fontWeight = "bold";
+                //3. get element by tag name
+                let tg = document.getElementsByTagName("p");
+                tg[2].style.fontSize = "20px";
+            }
+        </script>
+    </body>
+</html>
